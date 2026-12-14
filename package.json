@@ -1,5 +1,5 @@
 {
-  "name": "new-folder",
+  "name": "nida",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -10,9 +10,11 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "lucide-react": "^1.88.0",
+    "bootstrap": "^5.3.9",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-bootstrap": "^2.10.10",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7"
   },
   "devDependencies": {
     "@types/react": "^19.3.0",
