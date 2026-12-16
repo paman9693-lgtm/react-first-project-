@@ -5,7 +5,8 @@ const Layout = () => {
     <>
        <Link to="home">Home</Link> |
        <Link to="about">About</Link>|
-       <Link to="contact">Contact</Link>
+       <Link to="contact">Contact</Link> |
+       <Link to="event-demo">Event demo</Link>
 
        <hr size="4" color="red"/>
 

@@ -4,6 +4,7 @@ import Home from "./Home";
 import About from "./about";
 
 import Contact from "./Contact";
+import EventDemo from "./EventDemo";
 
 const App = () => {
   return (
@@ -14,6 +15,7 @@ const App = () => {
           <Route path="home" element={<Home />} />
           <Route path="about" element={<About />} />
           <Route path="contact" element={<Contact />} />
+          <Route path="event-demo" element={<EventDemo />} />
         </Route>
       </Routes>
     </BrowserRouter>
