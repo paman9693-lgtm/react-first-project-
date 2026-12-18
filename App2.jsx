@@ -1,14 +1,18 @@
-const App = () => {
-  const display = () => {
-    alert("Welcome to My Event!");
-  };
+import { useState, useEffect } from "react";
+const App=()=>{
+  const [count, setCount] = useState(0);
+  useEffect(()=>{
+    setTimeout(()=>{
+      setCount(count+1)
+    }, 5000);
+  
+  }, [])
 
-  return (
+  return(
     <>
-      <h1>Welcome !!!</h1>
-      <button onClick={display}>Click here!</button>
+      <h1>my Count : {count}</h1>
     </>
-  );
-};
-
+  )
+  
+}
 export default App;
